@@ -110,5 +110,7 @@ Para expandir este proyecto se podría:
 4. Mejorar la stealth del dispositivo
 
 ---
+![WhatsApp Image 2025-09-19 at 1 03 26 PM](https://github.com/user-attachments/assets/6db84ff0-2ba2-4bd4-a68f-bfba1b8d2998)
+
 
 **Documentación creada para fines educativos - Septiembre 2025**
